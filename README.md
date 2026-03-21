@@ -1,6 +1,6 @@
 # Rulify
 
-**Development of a self-verifiable decision engine: a symbolic execution approach for the identification and mitigation of semantic anomalies in business rules.**
+**Development of a self-verifiable rules engine: a symbolic execution approach for the identification and mitigation of semantic anomalies in business rules.**
 
 ## Abstract
 
@@ -29,7 +29,7 @@ Comprehensive documentation regarding the usage of the tool, test cases, and val
 ### 💻 Source Code
 
 - **`/client`**: Frontend application (Vue.js + Vite) providing the visual flow editor and interaction interface.
-- **`/server`**: Backend decision engine (Python + FastAPI) implementing the symbolic execution logic and rule parsing.
+- **`/server`**: Backend rules engine (Python + FastAPI) implementing the symbolic execution logic and rule parsing.
 
 ---
 
